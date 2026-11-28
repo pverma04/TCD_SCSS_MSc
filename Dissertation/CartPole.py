@@ -2,6 +2,9 @@ import gymnasium as gym
 import numpy as np
 import matplotlib.pyplot as plt
 
+#graph is fluctuating. Reduce alpha further
+
+
 #Updates
 # - Removed global variables, so the demo uses the best table saved, not the most recent
 # - Seeding: Each run starst from a fixed seed so runs can be reproduced (for debugging)
