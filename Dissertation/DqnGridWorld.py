@@ -179,7 +179,7 @@ def train_dqn_grid(number_of_episodes=300, seed=0, gamma=0.95, max_steps=100): #
 
         if (episode + 1) % 20 == 0:
             score, steps = evaluate(q_net)
-            if score > best_score:
+            if score >= best_score: #was just > to catch 8 (best score) this allows to keep the MOST RECENT
                 best_score = score
                 best_weights = copy.deepcopy(q_net.state_dict())
             print(f"Episode {episode + 1}: avg reward (last 20) = "

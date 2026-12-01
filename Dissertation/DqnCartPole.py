@@ -127,7 +127,7 @@ def train_dqn(number_of_episodes = 500, seed = 0):
         episode_rewards.append(total_reward)
         if (episode + 1) % 20 == 0:
             score, _ = evaluate(q_net, n_episodes=10, seed=20_000) #greedy checkpoint
-            if score > best_score:
+            if score >= best_score: #allow most recent best score to be kept, not just the first time it is reached
                 best_score = score
                 best_weights = copy.deepcopy(q_net.state_dict())
             print(f"Episode {episode + 1}: avg reward (last 20) = "
