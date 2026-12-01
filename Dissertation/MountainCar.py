@@ -67,7 +67,7 @@ def train_mountaincar(number_of_episodes=5000, seed=0):
         episode_successes.append(terminated)
         if (episode + 1) % 250 == 0:
             score, _ = evaluate(q_table, n_episodes = 20, seed = 20000)
-            if score > best_score:
+            if score >= best_score:
                 best_score, best_q = score, q_table.copy()
 
     env.close()
