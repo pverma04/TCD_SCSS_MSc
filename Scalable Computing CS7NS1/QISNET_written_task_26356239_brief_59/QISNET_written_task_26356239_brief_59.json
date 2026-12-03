@@ -1,0 +1,21 @@
+{
+  "brief_id": "brief_59",
+  "items": [
+    "SUS-03",
+    "ART-08",
+    "SEN-05",
+    "COM-06"
+  ],
+  "domains": [
+    "sustainability",
+    "arts",
+    "sensing",
+    "computing"
+  ],
+  "difficulty": [
+    "H",
+    "E",
+    "M",
+    "E"
+  ]
+}

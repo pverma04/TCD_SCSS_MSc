@@ -1,0 +1,7 @@
+{
+  "brief_id": "demo_brief",
+  "items": ["NET-02", "SEN-05", "COM-07", "ART-03"],
+  "domains": ["networking", "sensing", "computing", "arts"],
+  "difficulty": ["M", "M", "H", "E"],
+  "note": "Demonstration brief for marker training and calibration. Not part of the 80-student allocation: it reuses items from the bank so that the three demo submissions can all answer the same item (NET-02) and be marked like-for-like."
+}

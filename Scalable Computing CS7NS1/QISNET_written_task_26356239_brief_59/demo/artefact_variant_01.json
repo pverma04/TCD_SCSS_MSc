@@ -1,0 +1,30 @@
+{
+  "_note": "Stand-in for a student's Project 2 artefact (variant 01). The three demo submissions quote figures from this file; the low-scoring one quotes a figure that is not here.",
+  "variant_id": 1,
+  "group": "demo",
+  "physics": {
+    "f_link": 0.8823,
+    "f_swap": 0.9791,
+    "t2_ms": 43.9,
+    "q_swap": 0.814,
+    "purification_allowed": true
+  },
+  "topology": {
+    "type": "chain3",
+    "links": [
+      {"nodes": [0, 1], "attempt_rate": 2.0006, "p_success": 0.234},
+      {"nodes": [1, 2], "attempt_rate": 2.1863, "p_success": 0.141}
+    ]
+  },
+  "workload": {"arrival_rate_per_s": 244.9, "endpoints": [[0, 2]]},
+  "slo": {"min_rate": 203.3, "min_fidelity": 0.6921, "max_p95_latency_ms": 57.2},
+  "grading": {"seed": 1001, "sim_time_ms": 5000},
+  "calibration": {
+    "reference_policy": {
+      "rate": 257.8,
+      "mean_fidelity": 0.7135,
+      "p95_latency_ms": 37.4651,
+      "pairs_consumed_per_delivery": 2.9659
+    }
+  }
+}
