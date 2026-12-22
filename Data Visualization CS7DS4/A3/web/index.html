@@ -6,21 +6,54 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="page">
   <header>
     <h1>When do the seasons arrive now?</h1>
-    <!-- Temporary: the range chart replaces this picker in step 3 -->
-    <label>City <select id="city"></select></label>
+    <p class="sub">Daily mean temperature in 40 cities, 1961–1990 compared with 1996–2025 (ERA5 reanalysis). Click a city to see its calendar.</p>
   </header>
 
-  <section id="warp-panel">
-    <h2 id="warp-title"></h2>
-    <p id="warp-summary"></p>
-    <svg id="warp" role="img" aria-labelledby="warp-title warp-summary"></svg>
-    <p id="warp-readout" aria-live="polite"></p>
-    <div id="warp-legend" class="legend"></div>
-  </section>
+  <main>
+    <div class="left">
+      <section id="map-panel">
+        <h2>Where have the seasons moved most?</h2>
+        <div id="map-legend" class="legend"></div>
+        <svg id="map" role="img" aria-label="World map of the 40 cities, coloured by how much longer the warm season lasts"></svg>
+        <p id="map-readout" aria-live="polite">Hover over a dot for its numbers; click to open its calendar.</p>
+      </section>
+
+      <section id="warp-panel">
+        <h2 id="warp-title"></h2>
+        <p id="warp-summary"></p>
+        <svg id="warp" role="img" aria-labelledby="warp-title warp-summary"></svg>
+        <p id="warp-readout" aria-live="polite"></p>
+        <div id="warp-legend" class="legend"></div>
+      </section>
+    </div>
+
+    <section id="range-panel">
+      <h2>How far have the seasons moved?</h2>
+      <div class="legend">
+        <span><svg width="12" height="12"><circle cx="6" cy="6" r="4.2" fill="#257de0"/></svg>Spring</span>
+        <span><svg width="12" height="12"><rect x="2.4" y="2.4" width="7.2" height="7.2" fill="#f47230"/></svg>Autumn</span>
+        <span><svg width="12" height="12"><circle cx="6" cy="6" r="4.2" fill="white" stroke="#257de0" stroke-width="1.5"/></svg>Hollow: could be no change</span>
+        <span><svg width="18" height="12"><line x1="0" y1="6" x2="18" y2="6" stroke="#257de0" stroke-width="2" opacity=".4"/></svg>Likely range</span>
+      </div>
+      <svg id="range" role="group" aria-label="Seasonal shift by city"></svg>
+      <p id="range-readout" aria-live="polite">Hover over a city for its numbers; click to open its calendar.</p>
+      <h3>Seasons too weak to measure</h3>
+      <p class="note">Yearly temperature range under 5 °C, so there is no clear spring or autumn to shift.</p>
+      <div id="weak-list"></div>
+    </section>
+  </main>
+
+</div>
 
   <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script src="common.js"></script>
   <script src="warp.js"></script>
+  <script src="range.js"></script>
+  <script src="map.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

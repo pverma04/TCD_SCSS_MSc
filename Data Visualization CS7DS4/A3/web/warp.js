@@ -7,10 +7,6 @@ const M = { top: 46, right: 16, bottom: 52, left: 16 };
 const STRIP = 22;                       // height of each calendar strip
 const Y_OLD = M.top;                    // top strip: baseline period
 const Y_NEW = H - M.bottom - STRIP;     // bottom strip: recent period
-const BASELINE = "1961–1990", RECENT = "1996–2025";
-const COLOR = { spring: "#257de0", autumn: "#f47230" };
-// Darker shades for the blocks, so they read differently from the lines in the legend.
-const BLOCK = { cold: "#185FA5", heat: "#993C1D" };
 const FADED = 0.18; // opacity of unreliable links
 
 // The calendar shows one extra month at each end (December before January,
@@ -19,26 +15,11 @@ const PAD = 31;
 const x = d3.scaleLinear([-PAD, 365 + PAD], [M.left, W - M.right]);
 const dayDate = d => new Date(Date.UTC(2023, 0, 1 + Math.round(d)));
 const fmtDate = d3.utcFormat("%-d %B");
-// Wrap a day difference into -182..+182, so 20 Dec -> 5 Jan is +16, not -349.
-const wrap = d => ((d + 182.5) % 365 + 365) % 365 - 182.5;
-
-// Plain-English text for a shift, e.g. "10 days earlier" or "no change".
-function days(v) {
-  const n = Math.abs(Math.round(v));
-  if (n === 0) return "no change";
-  return `${n} day${n === 1 ? "" : "s"} ${v < 0 ? "earlier" : "later"}`;
-}
-function likely(s) {
-  const lo = Math.round(s.lo), hi = Math.round(s.hi);
-  if (lo < 0 && hi < 0) return `likely ${-hi} to ${-lo} days earlier`;
-  if (lo > 0 && hi > 0) return `likely ${lo} to ${hi} days later`;
-  return `likely between ${days(lo)} and ${days(hi)}: could be no change`;
-}
 
 function drawWarp(city, curves) {
   const svg = d3.select("#warp").attr("viewBox", [0, 0, W, H]);
   svg.selectAll("*").remove();
-  d3.select("#warp-title").text(`${city.city}, ${city.country}`);
+  d3.select("#warp-title").text(`${displayName(city.city)}, ${city.country}`);
   d3.select("#warp-readout").text("");
 
   if (city.weak) {
@@ -153,11 +134,3 @@ function drawWarp(city, curves) {
     <span><i class="swatch" style="background:${BLOCK.cold}"></i>Top block: cold that no longer happens</span>
     <span><i class="swatch" style="background:${BLOCK.heat}"></i>Bottom block: warmth that never happened before</span>`);
 }
-
-Promise.all([d3.json("data/cities.json"), d3.json("data/warp.json")]).then(([cities, curves]) => {
-  const byName = name => cities.find(c => c.city === name);
-  const select = d3.select("#city");
-  select.selectAll("option").data(cities.map(c => c.city).sort()).join("option").text(d => d);
-  select.property("value", "Dublin").on("change", () => drawWarp(byName(select.property("value")), curves));
-  drawWarp(byName("Dublin"), curves);
-});
