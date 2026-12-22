@@ -1,0 +1,41 @@
+city,country,continent,climate,lat,lon,grid_lat,grid_lon,elevation
+New York,USA,North America,Humid subtropical,40.71,-74.01,40.75,-74.0,27.0
+Tokyo,Japan,Asia,Humid subtropical,35.68,139.69,35.75,139.75,38.0
+London,UK,Europe,Oceanic,51.51,-0.13,51.5,-0.25,29.0
+Sao Paulo,Brazil,South America,Humid subtropical,-23.55,-46.63,-23.5,-46.75,737.0
+Cairo,Egypt,Africa,Desert,30.04,31.24,30.0,31.25,29.0
+Sydney,Australia,Oceania,Humid subtropical,-33.87,151.21,-33.75,151.0,69.0
+Los Angeles,USA,North America,Mediterranean,34.05,-118.24,34.0,-118.25,87.0
+Chicago,USA,North America,Continental,41.88,-87.63,42.0,-87.75,265.0
+Mexico City,Mexico,North America,Highland,19.43,-99.13,19.5,-99.25,2238.0
+Moscow,Russia,Europe,Continental,55.76,37.62,55.75,37.5,161.0
+Delhi,India,Asia,Humid subtropical,28.61,77.21,28.5,77.25,217.0
+Johannesburg,South Africa,Africa,Highland,-26.2,28.05,-26.25,28.0,1743.0
+Buenos Aires,Argentina,South America,Humid subtropical,-34.6,-58.38,-34.5,-58.5,23.0
+Jakarta,Indonesia,Asia,Tropical,-6.21,106.85,-6.25,106.75,14.0
+Madrid,Spain,Europe,Mediterranean,40.42,-3.7,40.5,-3.75,667.0
+Shanghai,China,Asia,Humid subtropical,31.23,121.47,31.25,121.5,3.0
+Ulaanbaatar,Mongolia,Asia,Continental,47.89,106.91,48.0,107.0,1290.0
+Anchorage,USA,North America,Subarctic,61.22,-149.9,61.25,-149.75,10.0
+Riyadh,Saudi Arabia,Asia,Desert,24.71,46.68,24.75,46.75,623.0
+Lagos,Nigeria,Africa,Tropical,6.52,3.38,6.5,3.5,10.0
+Paris,France,Europe,Oceanic,48.86,2.35,48.75,2.25,50.0
+Seoul,South Korea,Asia,Continental,37.57,126.98,37.5,127.0,37.0
+Beijing,China,Asia,Continental,39.9,116.41,40.0,116.5,52.0
+Istanbul,Turkey,Europe,Mediterranean,41.01,28.98,41.0,29.0,36.0
+Santiago,Chile,South America,Mediterranean,-33.45,-70.67,-33.5,-70.75,540.0
+Toronto,Canada,North America,Continental,43.65,-79.38,43.75,-79.5,87.0
+Perth,Australia,Oceania,Mediterranean,-31.95,115.86,-32.0,115.75,16.0
+Casablanca,Morocco,Africa,Mediterranean,33.57,-7.59,33.5,-7.5,48.0
+Tehran,Iran,Asia,Desert,35.69,51.39,35.75,51.5,1177.0
+Houston,USA,North America,Humid subtropical,29.76,-95.37,29.75,-95.25,20.0
+Dhaka,Bangladesh,Asia,Tropical,23.81,90.41,23.75,90.5,9.0
+Lima,Peru,South America,Desert,-12.05,-77.04,-12.0,-77.0,148.0
+Auckland,New Zealand,Oceania,Oceanic,-36.85,174.76,-36.75,174.75,35.0
+Guangzhou,China,Asia,Humid subtropical,23.13,113.26,23.25,113.25,21.0
+Kolkata,India,Asia,Tropical,22.57,88.36,22.5,88.25,12.0
+Nairobi,Kenya,Africa,Highland,-1.29,36.82,-1.25,36.75,1668.0
+Bogota,Colombia,South America,Highland,4.71,-74.07,4.75,-74.0,2558.0
+Manila,Philippines,Asia,Tropical,14.6,120.98,14.5,121.0,12.0
+Kinshasa,DR Congo,Africa,Tropical,-4.44,15.27,-4.5,15.25,439.0
+Dublin,Ireland,Europe,Oceanic,53.35,-6.26,53.25,-6.25,11.0
