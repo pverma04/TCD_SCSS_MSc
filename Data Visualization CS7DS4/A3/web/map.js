@@ -1,7 +1,7 @@
 // World map: one dot per city, coloured by how much longer the warm season
 // lasts now (spring warmth earlier + autumn warmth later). Click to select.
 
-const MAP = { width: 844, height: 266, dot: 5.5 };
+const MAP = { width: 844, height: 230, dot: 5.5 };
 // Single-hue sequential scale; clamped so Mexico City (45 days) doesn't wash out the rest.
 const LONGER_MAX = 35;
 const longerColor = d3.scaleSequential([0, LONGER_MAX], d3.interpolateRgb("#a3d9c5", "#0b4a3b")).clamp(true);
@@ -40,7 +40,8 @@ function drawMap(cities, world, onSelect) {
   const dots = svg.append("g").selectAll("circle").data(nodes).join("circle")
     .attr("cx", d => d.x).attr("cy", d => d.y).attr("r", MAP.dot)
     .attr("fill", d => d.c.weak ? WEAK_COLOR : longerColor(d.longer))
-    .attr("stroke", "white").attr("stroke-width", 1.5).style("cursor", "pointer");
+    .attr("stroke", "white").attr("stroke-width", 1.5).style("cursor", "pointer")
+    .attr("tabindex", 0).attr("role", "button").attr("aria-label", d => displayName(d.c.city));
 
   const label = svg.append("text").attr("class", "map-label").attr("display", "none");
 
@@ -49,7 +50,8 @@ function drawMap(cities, world, onSelect) {
       ? `${displayName(d.c.city)}: seasons too weak to measure (${d.c.range.toFixed(1)} °C yearly range)`
       : `${displayName(d.c.city)}: warm season ${Math.round(d.longer)} days longer ` +
         `(spring ${days(d.c.spring.shift)}, autumn ${days(d.c.autumn.shift)})`))
-    .on("click", (event, d) => onSelect(d.c.city));
+    .on("click", (event, d) => onSelect(d.c.city))
+    .on("keydown", (event, d) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); onSelect(d.c.city); } });
 
   // Colour legend: a gradient bar built from the same scale.
   const stops = d3.range(0, 1.001, 0.1).map(t => `${longerColor(t * LONGER_MAX)} ${t * 100}%`).join(",");

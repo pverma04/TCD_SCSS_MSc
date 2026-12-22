@@ -10,6 +10,7 @@
   <header>
     <h1>When do the seasons arrive now?</h1>
     <p class="sub">Daily mean temperature in 40 cities, 1961–1990 compared with 1996–2025 (ERA5 reanalysis). Click a city to see its calendar.</p>
+    <p class="headline" id="headline"></p>
   </header>
 
   <main>
@@ -23,11 +24,17 @@
 
       <section id="warp-panel">
         <h2 id="warp-title"></h2>
+        <p class="note">How to read it: each line joins a date now (bottom) to the date in 1961–1990 (top) that had the same average temperature. If the bottom end is left of the top end, that temperature now comes earlier; if right, later.</p>
         <p id="warp-summary"></p>
         <svg id="warp" role="img" aria-labelledby="warp-title warp-summary"></svg>
         <p id="warp-readout" aria-live="polite"></p>
         <div id="warp-legend" class="legend"></div>
       </section>
+
+      <footer>
+        Data: ERA5 reanalysis via <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0); contains modified Copernicus Climate Change Service information. Map: Natural Earth via world-atlas.
+        Method: each period's daily means are averaged and smoothed; shifts are averaged over the middle half of each city's yearly temperature range; likely ranges are 95% bootstrap intervals (1,000 resamples of years).
+      </footer>
     </div>
 
     <section id="range-panel">

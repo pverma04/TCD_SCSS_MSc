@@ -2,7 +2,7 @@
 // average temperature. Reads data/cities.json and data/warp.json, which come
 // from analysis/compute_shifts.py.
 
-const W = 900, H = 330;
+const W = 900, H = 304;
 const M = { top: 46, right: 16, bottom: 52, left: 16 };
 const STRIP = 22;                       // height of each calendar strip
 const Y_OLD = M.top;                    // top strip: baseline period
@@ -63,7 +63,7 @@ function drawWarp(city, curves) {
 
   // Coloured blocks: days with no match in the other period.
   // Top: baseline days colder than anything now. Bottom: recent days warmer than anything then.
-  function blocks(test, y, color) {
+  function blocks(test, y, color, text) {
     const runs = [];
     let start = null;
     for (let d = -PAD; d <= 365 + PAD; d++) {
@@ -79,9 +79,24 @@ function drawWarp(city, curves) {
       .attr("fill", "white").attr("opacity", 0.55);
     svg.append("rect").attr("x", x(365)).attr("width", x(365 + PAD) - x(365)).attr("y", y).attr("height", STRIP)
       .attr("fill", "white").attr("opacity", 0.55);
+
+    // Label the widest block inside the main year: inside it if the text fits,
+    // otherwise just beside it on the grey strip.
+    const main = runs.map(([a, b]) => [Math.max(a, 0), Math.min(b, 365)]).filter(([a, b]) => b > a);
+    if (!main.length) return;
+    const [a, b] = main.reduce((best, r) => (r[1] - r[0] > best[1] - best[0] ? r : best));
+    const label = svg.append("text").attr("class", "block-label").attr("y", y + STRIP / 2 + 4).text(text);
+    const width = label.node().getComputedTextLength();
+    if (x(b) - x(a) >= width + 12) {
+      label.attr("x", (x(a) + x(b)) / 2).attr("text-anchor", "middle").attr("fill", "white");
+    } else if (x(b) + width + 8 < x(365)) {
+      label.attr("x", x(b) + 6).attr("fill", color);
+    } else {
+      label.attr("x", x(a) - 6).attr("text-anchor", "end").attr("fill", color);
+    }
   }
-  blocks(d => old[d] < d3.min(now), Y_OLD, BLOCK.cold);
-  blocks(d => now[d] > d3.max(old), Y_NEW, BLOCK.heat);
+  blocks(d => old[d] < d3.min(now), Y_OLD, BLOCK.cold, "No longer this cold");
+  blocks(d => now[d] > d3.max(old), Y_NEW, BLOCK.heat, "Never this warm before");
 
   // Which half of the year is warming? From the recent curve's coldest to warmest day.
   const lo = d3.minIndex(now), hi = d3.maxIndex(now);
@@ -131,6 +146,5 @@ function drawWarp(city, curves) {
     <span><i class="swatch" style="background:${COLOR.spring}"></i>Spring link</span>
     <span><i class="swatch" style="background:${COLOR.autumn}"></i>Autumn link</span>
     <span><i class="swatch" style="background:${COLOR.spring};opacity:${FADED}"></i>Faded: flat part of the year, unreliable</span>
-    <span><i class="swatch" style="background:${BLOCK.cold}"></i>Top block: cold that no longer happens</span>
-    <span><i class="swatch" style="background:${BLOCK.heat}"></i>Bottom block: warmth that never happened before</span>`);
+    <span>Dark blocks: temperatures with no match in the other period</span>`);
 }

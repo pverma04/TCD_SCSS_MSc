@@ -1,5 +1,6 @@
 /* Page sized for one screen, about A4 landscape (1400 x 990). */
 :root {
+  color-scheme: light;
   --text: #1a1a1a;
   --muted: #666;
   --strip: #ececec;
@@ -7,7 +8,7 @@
   --hover: #f3f3f3;
 }
 * { box-sizing: border-box; }
-body { margin: 0; font: 14px/1.45 system-ui, sans-serif; color: var(--text); overflow: hidden; }
+body { margin: 0; background: #fff; font: 14px/1.45 system-ui, sans-serif; color: var(--text); overflow: hidden; }
 #page { position: absolute; top: 0; width: 1400px; height: 990px; padding: 16px 24px; transform-origin: 0 0; }
 h1 { font-size: 22px; font-weight: 500; margin: 0; }
 h2 { font-size: 17px; font-weight: 500; margin: 0 0 2px; }
@@ -16,7 +17,7 @@ h3 { font-size: 14px; font-weight: 500; margin: 14px 0 0; }
 header { margin-bottom: 14px; }
 
 main { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 28px; }
-#map-panel { margin-bottom: 14px; }
+#map-panel { margin-bottom: 10px; }
 #map { width: 100%; height: auto; display: block; }
 #map-readout { margin: 2px 0 0; color: var(--muted); min-height: 1.45em; }
 .ramp { display: inline-grid !important; grid-template-columns: auto auto; gap: 0 4px; }
@@ -48,3 +49,9 @@ main { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 28px; }
 .chip span { color: var(--muted); }
 .chip:hover { background: var(--hover); }
 .chip.selected { background: var(--select); border-color: #9bb3d6; }
+.load-error { grid-column: 1 / -1; padding: 16px; border: 1px solid #e0b4b4; background: #fcf1f1; border-radius: 8px; color: #7a1f1f; }
+.block-label { font-size: 12px; font-weight: 500; }
+.headline { margin: 4px 0 0; font-size: 15px; }
+#warp-panel .note { margin: 2px 0 4px; font-size: 13px; }
+footer { margin-top: 8px; font-size: 12px; color: var(--muted); line-height: 1.4; }
+footer a { color: inherit; }
