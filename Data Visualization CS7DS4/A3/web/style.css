@@ -1,0 +1,20 @@
+:root {
+  --text: #1a1a1a;
+  --muted: #666;
+  --strip: #ececec;
+  --spring: #257de0;
+  --autumn: #f47230;
+}
+body { margin: 24px; font: 15px/1.5 system-ui, sans-serif; color: var(--text); }
+header { display: flex; align-items: baseline; gap: 24px; }
+h1 { font-size: 22px; font-weight: 500; margin: 0 0 16px; }
+h2 { font-size: 18px; font-weight: 500; margin: 0; }
+#warp-panel { max-width: 900px; }
+#warp { width: 100%; height: auto; display: block; }
+#warp-summary, #warp-readout { margin: 4px 0; color: var(--muted); }
+#warp-readout { min-height: 1.5em; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.swatch { width: 18px; height: 10px; display: inline-block; border-radius: 2px; }
+.axis-label { font-size: 13px; fill: var(--muted); }
+.period-label { font-size: 13px; fill: var(--text); font-weight: 500; }

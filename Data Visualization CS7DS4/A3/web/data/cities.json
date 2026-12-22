@@ -1,0 +1,838 @@
+[
+ {
+  "city": "New York",
+  "country": "USA",
+  "continent": "North America",
+  "climate": "Humid subtropical",
+  "lat": 40.71,
+  "lon": -74.01,
+  "range": 25.7,
+  "warming": 1.02,
+  "weak": false,
+  "spring": {
+   "shift": -3.6,
+   "lo": -6.2,
+   "hi": -1.0,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 4.1,
+   "lo": 1.9,
+   "hi": 6.6,
+   "clear": true
+  }
+ },
+ {
+  "city": "Tokyo",
+  "country": "Japan",
+  "continent": "Asia",
+  "climate": "Humid subtropical",
+  "lat": 35.68,
+  "lon": 139.69,
+  "range": 22.2,
+  "warming": 1.13,
+  "weak": false,
+  "spring": {
+   "shift": -7.2,
+   "lo": -9.7,
+   "hi": -5.0,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 4.6,
+   "lo": 2.8,
+   "hi": 6.3,
+   "clear": true
+  }
+ },
+ {
+  "city": "London",
+  "country": "UK",
+  "continent": "Europe",
+  "climate": "Oceanic",
+  "lat": 51.51,
+  "lon": -0.13,
+  "range": 13.0,
+  "warming": 1.21,
+  "weak": false,
+  "spring": {
+   "shift": -13.9,
+   "lo": -18.1,
+   "hi": -9.9,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 8.6,
+   "lo": 5.2,
+   "hi": 11.9,
+   "clear": true
+  }
+ },
+ {
+  "city": "Sao Paulo",
+  "country": "Brazil",
+  "continent": "South America",
+  "climate": "Humid subtropical",
+  "lat": -23.55,
+  "lon": -46.63,
+  "range": 6.4,
+  "warming": 0.76,
+  "weak": false,
+  "spring": {
+   "shift": -23.8,
+   "lo": -34.8,
+   "hi": -12.3,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 9.2,
+   "lo": 3.5,
+   "hi": 14.4,
+   "clear": true
+  }
+ },
+ {
+  "city": "Cairo",
+  "country": "Egypt",
+  "continent": "Africa",
+  "climate": "Desert",
+  "lat": 30.04,
+  "lon": 31.24,
+  "range": 15.5,
+  "warming": 1.31,
+  "weak": false,
+  "spring": {
+   "shift": -6.3,
+   "lo": -9.9,
+   "hi": -2.8,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 10.4,
+   "lo": 7.7,
+   "hi": 13.0,
+   "clear": true
+  }
+ },
+ {
+  "city": "Sydney",
+  "country": "Australia",
+  "continent": "Oceania",
+  "climate": "Humid subtropical",
+  "lat": -33.87,
+  "lon": 151.21,
+  "range": 11.9,
+  "warming": 0.71,
+  "weak": false,
+  "spring": {
+   "shift": -10.5,
+   "lo": -14.7,
+   "hi": -6.3,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 3.4,
+   "lo": 0.7,
+   "hi": 6.0,
+   "clear": true
+  }
+ },
+ {
+  "city": "Los Angeles",
+  "country": "USA",
+  "continent": "North America",
+  "climate": "Mediterranean",
+  "lat": 34.05,
+  "lon": -118.24,
+  "range": 12.1,
+  "warming": 0.48,
+  "weak": false,
+  "spring": {
+   "shift": -6.2,
+   "lo": -14.1,
+   "hi": 1.6,
+   "clear": false
+  },
+  "autumn": {
+   "shift": 4.7,
+   "lo": 1.0,
+   "hi": 8.3,
+   "clear": true
+  }
+ },
+ {
+  "city": "Chicago",
+  "country": "USA",
+  "continent": "North America",
+  "climate": "Continental",
+  "lat": 41.88,
+  "lon": -87.63,
+  "range": 28.9,
+  "warming": 0.9,
+  "weak": false,
+  "spring": {
+   "shift": -3.0,
+   "lo": -6.3,
+   "hi": 0.1,
+   "clear": false
+  },
+  "autumn": {
+   "shift": 3.4,
+   "lo": 1.0,
+   "hi": 6.0,
+   "clear": true
+  }
+ },
+ {
+  "city": "Mexico City",
+  "country": "Mexico",
+  "continent": "North America",
+  "climate": "Highland",
+  "lat": 19.43,
+  "lon": -99.13,
+  "range": 5.5,
+  "warming": 1.24,
+  "weak": false,
+  "spring": {
+   "shift": -22.1,
+   "lo": -28.6,
+   "hi": -16.2,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 22.7,
+   "lo": 15.5,
+   "hi": 31.4,
+   "clear": true
+  }
+ },
+ {
+  "city": "Moscow",
+  "country": "Russia",
+  "continent": "Europe",
+  "climate": "Continental",
+  "lat": 55.76,
+  "lon": 37.62,
+  "range": 28.3,
+  "warming": 1.57,
+  "weak": false,
+  "spring": {
+   "shift": -5.2,
+   "lo": -8.9,
+   "hi": -1.7,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 6.0,
+   "lo": 2.5,
+   "hi": 9.7,
+   "clear": true
+  }
+ },
+ {
+  "city": "Delhi",
+  "country": "India",
+  "continent": "Asia",
+  "climate": "Humid subtropical",
+  "lat": 28.61,
+  "lon": 77.21,
+  "range": 20.0,
+  "warming": 0.18,
+  "weak": false,
+  "spring": {
+   "shift": -2.2,
+   "lo": -4.4,
+   "hi": 0.2,
+   "clear": false
+  },
+  "autumn": {
+   "shift": 2.4,
+   "lo": -0.4,
+   "hi": 5.3,
+   "clear": false
+  }
+ },
+ {
+  "city": "Johannesburg",
+  "country": "South Africa",
+  "continent": "Africa",
+  "climate": "Highland",
+  "lat": -26.2,
+  "lon": 28.05,
+  "range": 11.2,
+  "warming": 0.82,
+  "weak": false,
+  "spring": {
+   "shift": -10.6,
+   "lo": -14.1,
+   "hi": -7.2,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 6.9,
+   "lo": 3.1,
+   "hi": 10.6,
+   "clear": true
+  }
+ },
+ {
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "continent": "South America",
+  "climate": "Humid subtropical",
+  "lat": -34.6,
+  "lon": -58.38,
+  "range": 12.9,
+  "warming": 0.63,
+  "weak": false,
+  "spring": {
+   "shift": -10.7,
+   "lo": -13.8,
+   "hi": -7.7,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 4.4,
+   "lo": 1.3,
+   "hi": 7.4,
+   "clear": true
+  }
+ },
+ {
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "continent": "Asia",
+  "climate": "Tropical",
+  "lat": -6.21,
+  "lon": 106.85,
+  "range": 1.3,
+  "warming": 0.69,
+  "weak": true
+ },
+ {
+  "city": "Madrid",
+  "country": "Spain",
+  "continent": "Europe",
+  "climate": "Mediterranean",
+  "lat": 40.42,
+  "lon": -3.7,
+  "range": 20.3,
+  "warming": 1.22,
+  "weak": false,
+  "spring": {
+   "shift": -12.8,
+   "lo": -16.3,
+   "hi": -9.3,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 3.8,
+   "lo": 1.4,
+   "hi": 6.1,
+   "clear": true
+  }
+ },
+ {
+  "city": "Shanghai",
+  "country": "China",
+  "continent": "Asia",
+  "climate": "Humid subtropical",
+  "lat": 31.23,
+  "lon": 121.47,
+  "range": 23.7,
+  "warming": 1.48,
+  "weak": false,
+  "spring": {
+   "shift": -11.3,
+   "lo": -13.4,
+   "hi": -9.3,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 6.8,
+   "lo": 5.1,
+   "hi": 8.2,
+   "clear": true
+  }
+ },
+ {
+  "city": "Ulaanbaatar",
+  "country": "Mongolia",
+  "continent": "Asia",
+  "climate": "Continental",
+  "lat": 47.89,
+  "lon": 106.91,
+  "range": 38.8,
+  "warming": 1.37,
+  "weak": false,
+  "spring": {
+   "shift": -7.8,
+   "lo": -10.0,
+   "hi": -5.6,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 2.2,
+   "lo": 0.0,
+   "hi": 4.5,
+   "clear": true
+  }
+ },
+ {
+  "city": "Anchorage",
+  "country": "USA",
+  "continent": "North America",
+  "climate": "Subarctic",
+  "lat": 61.22,
+  "lon": -149.9,
+  "range": 24.8,
+  "warming": 1.38,
+  "weak": false,
+  "spring": {
+   "shift": -7.7,
+   "lo": -12.7,
+   "hi": -3.1,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 5.2,
+   "lo": 1.9,
+   "hi": 8.6,
+   "clear": true
+  }
+ },
+ {
+  "city": "Riyadh",
+  "country": "Saudi Arabia",
+  "continent": "Asia",
+  "climate": "Desert",
+  "lat": 24.71,
+  "lon": 46.68,
+  "range": 22.6,
+  "warming": 1.96,
+  "weak": false,
+  "spring": {
+   "shift": -9.8,
+   "lo": -12.3,
+   "hi": -7.1,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 8.8,
+   "lo": 6.5,
+   "hi": 10.9,
+   "clear": true
+  }
+ },
+ {
+  "city": "Lagos",
+  "country": "Nigeria",
+  "continent": "Africa",
+  "climate": "Tropical",
+  "lat": 6.52,
+  "lon": 3.38,
+  "range": 3.2,
+  "warming": 0.67,
+  "weak": true
+ },
+ {
+  "city": "Paris",
+  "country": "France",
+  "continent": "Europe",
+  "climate": "Oceanic",
+  "lat": 48.86,
+  "lon": 2.35,
+  "range": 15.5,
+  "warming": 1.34,
+  "weak": false,
+  "spring": {
+   "shift": -13.3,
+   "lo": -17.4,
+   "hi": -9.2,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 7.4,
+   "lo": 4.4,
+   "hi": 10.6,
+   "clear": true
+  }
+ },
+ {
+  "city": "Seoul",
+  "country": "South Korea",
+  "continent": "Asia",
+  "climate": "Continental",
+  "lat": 37.57,
+  "lon": 126.98,
+  "range": 28.6,
+  "warming": 0.92,
+  "weak": false,
+  "spring": {
+   "shift": -5.7,
+   "lo": -7.6,
+   "hi": -3.8,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 2.5,
+   "lo": 0.8,
+   "hi": 4.2,
+   "clear": true
+  }
+ },
+ {
+  "city": "Beijing",
+  "country": "China",
+  "continent": "Asia",
+  "climate": "Continental",
+  "lat": 39.9,
+  "lon": 116.41,
+  "range": 32.3,
+  "warming": 1.15,
+  "weak": false,
+  "spring": {
+   "shift": -5.7,
+   "lo": -7.9,
+   "hi": -3.3,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 2.2,
+   "lo": 1.0,
+   "hi": 3.6,
+   "clear": true
+  }
+ },
+ {
+  "city": "Istanbul",
+  "country": "Turkey",
+  "continent": "Europe",
+  "climate": "Mediterranean",
+  "lat": 41.01,
+  "lon": 28.98,
+  "range": 17.6,
+  "warming": 0.77,
+  "weak": false,
+  "spring": {
+   "shift": -2.9,
+   "lo": -5.5,
+   "hi": -0.3,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 4.3,
+   "lo": 0.8,
+   "hi": 8.0,
+   "clear": true
+  }
+ },
+ {
+  "city": "Santiago",
+  "country": "Chile",
+  "continent": "South America",
+  "climate": "Mediterranean",
+  "lat": -33.45,
+  "lon": -70.67,
+  "range": 13.2,
+  "warming": -0.01,
+  "weak": false,
+  "spring": {
+   "shift": 0.1,
+   "lo": -3.2,
+   "hi": 3.8,
+   "clear": false
+  },
+  "autumn": {
+   "shift": -1.4,
+   "lo": -4.6,
+   "hi": 1.4,
+   "clear": false
+  }
+ },
+ {
+  "city": "Toronto",
+  "country": "Canada",
+  "continent": "North America",
+  "climate": "Continental",
+  "lat": 43.65,
+  "lon": -79.38,
+  "range": 27.3,
+  "warming": 0.98,
+  "weak": false,
+  "spring": {
+   "shift": -2.7,
+   "lo": -5.4,
+   "hi": 0.1,
+   "clear": false
+  },
+  "autumn": {
+   "shift": 3.9,
+   "lo": 1.4,
+   "hi": 6.6,
+   "clear": true
+  }
+ },
+ {
+  "city": "Perth",
+  "country": "Australia",
+  "continent": "Oceania",
+  "climate": "Mediterranean",
+  "lat": -31.95,
+  "lon": 115.86,
+  "range": 10.7,
+  "warming": 0.4,
+  "weak": false,
+  "spring": {
+   "shift": -6.9,
+   "lo": -11.9,
+   "hi": -2.0,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 4.3,
+   "lo": 0.7,
+   "hi": 7.8,
+   "clear": true
+  }
+ },
+ {
+  "city": "Casablanca",
+  "country": "Morocco",
+  "continent": "Africa",
+  "climate": "Mediterranean",
+  "lat": 33.57,
+  "lon": -7.59,
+  "range": 11.2,
+  "warming": 0.89,
+  "weak": false,
+  "spring": {
+   "shift": -20.4,
+   "lo": -25.4,
+   "hi": -15.8,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 7.7,
+   "lo": 3.9,
+   "hi": 11.7,
+   "clear": true
+  }
+ },
+ {
+  "city": "Tehran",
+  "country": "Iran",
+  "continent": "Asia",
+  "climate": "Desert",
+  "lat": 35.69,
+  "lon": 51.39,
+  "range": 30.8,
+  "warming": 1.94,
+  "weak": false,
+  "spring": {
+   "shift": -11.0,
+   "lo": -14.0,
+   "hi": -7.8,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 5.7,
+   "lo": 3.2,
+   "hi": 8.4,
+   "clear": true
+  }
+ },
+ {
+  "city": "Houston",
+  "country": "USA",
+  "continent": "North America",
+  "climate": "Humid subtropical",
+  "lat": 29.76,
+  "lon": -95.37,
+  "range": 17.3,
+  "warming": 1.02,
+  "weak": false,
+  "spring": {
+   "shift": -8.1,
+   "lo": -11.9,
+   "hi": -4.4,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 5.1,
+   "lo": 2.0,
+   "hi": 8.3,
+   "clear": true
+  }
+ },
+ {
+  "city": "Dhaka",
+  "country": "Bangladesh",
+  "continent": "Asia",
+  "climate": "Tropical",
+  "lat": 23.81,
+  "lon": 90.41,
+  "range": 10.7,
+  "warming": 0.52,
+  "weak": false,
+  "spring": {
+   "shift": -0.7,
+   "lo": -3.2,
+   "hi": 2.0,
+   "clear": false
+  },
+  "autumn": {
+   "shift": 5.1,
+   "lo": 3.2,
+   "hi": 6.7,
+   "clear": true
+  }
+ },
+ {
+  "city": "Lima",
+  "country": "Peru",
+  "continent": "South America",
+  "climate": "Desert",
+  "lat": -12.05,
+  "lon": -77.04,
+  "range": 4.9,
+  "warming": 0.26,
+  "weak": true
+ },
+ {
+  "city": "Auckland",
+  "country": "New Zealand",
+  "continent": "Oceania",
+  "climate": "Oceanic",
+  "lat": -36.85,
+  "lon": 174.76,
+  "range": 8.1,
+  "warming": 0.52,
+  "weak": false,
+  "spring": {
+   "shift": -8.8,
+   "lo": -13.5,
+   "hi": -3.8,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 8.3,
+   "lo": 4.2,
+   "hi": 12.3,
+   "clear": true
+  }
+ },
+ {
+  "city": "Guangzhou",
+  "country": "China",
+  "continent": "Asia",
+  "climate": "Humid subtropical",
+  "lat": 23.13,
+  "lon": 113.26,
+  "range": 15.7,
+  "warming": 0.79,
+  "weak": false,
+  "spring": {
+   "shift": -6.5,
+   "lo": -9.8,
+   "hi": -3.2,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 6.5,
+   "lo": 4.2,
+   "hi": 8.8,
+   "clear": true
+  }
+ },
+ {
+  "city": "Kolkata",
+  "country": "India",
+  "continent": "Asia",
+  "climate": "Tropical",
+  "lat": 22.57,
+  "lon": 88.36,
+  "range": 11.9,
+  "warming": 0.39,
+  "weak": false,
+  "spring": {
+   "shift": -0.1,
+   "lo": -2.5,
+   "hi": 2.3,
+   "clear": false
+  },
+  "autumn": {
+   "shift": 5.1,
+   "lo": 3.0,
+   "hi": 7.5,
+   "clear": true
+  }
+ },
+ {
+  "city": "Nairobi",
+  "country": "Kenya",
+  "continent": "Africa",
+  "climate": "Highland",
+  "lat": -1.29,
+  "lon": 36.82,
+  "range": 3.6,
+  "warming": 0.98,
+  "weak": true
+ },
+ {
+  "city": "Bogota",
+  "country": "Colombia",
+  "continent": "South America",
+  "climate": "Highland",
+  "lat": 4.71,
+  "lon": -74.07,
+  "range": 1.4,
+  "warming": 0.45,
+  "weak": true
+ },
+ {
+  "city": "Manila",
+  "country": "Philippines",
+  "continent": "Asia",
+  "climate": "Tropical",
+  "lat": 14.6,
+  "lon": 120.98,
+  "range": 3.8,
+  "warming": 0.55,
+  "weak": true
+ },
+ {
+  "city": "Kinshasa",
+  "country": "DR Congo",
+  "continent": "Africa",
+  "climate": "Tropical",
+  "lat": -4.44,
+  "lon": 15.27,
+  "range": 2.5,
+  "warming": 0.86,
+  "weak": true
+ },
+ {
+  "city": "Dublin",
+  "country": "Ireland",
+  "continent": "Europe",
+  "climate": "Oceanic",
+  "lat": 53.35,
+  "lon": -6.26,
+  "range": 10.6,
+  "warming": 0.7,
+  "weak": false,
+  "spring": {
+   "shift": -9.8,
+   "lo": -13.7,
+   "hi": -6.2,
+   "clear": true
+  },
+  "autumn": {
+   "shift": 6.6,
+   "lo": 2.6,
+   "hi": 10.5,
+   "clear": true
+  }
+ }
+]

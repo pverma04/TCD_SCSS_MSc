@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Season shift: when do the seasons arrive now?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>When do the seasons arrive now?</h1>
+    <!-- Temporary: the range chart replaces this picker in step 3 -->
+    <label>City <select id="city"></select></label>
+  </header>
+
+  <section id="warp-panel">
+    <h2 id="warp-title"></h2>
+    <p id="warp-summary"></p>
+    <svg id="warp" role="img" aria-labelledby="warp-title warp-summary"></svg>
+    <p id="warp-readout" aria-live="polite"></p>
+    <div id="warp-legend" class="legend"></div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="warp.js"></script>
+</body>
+</html>
