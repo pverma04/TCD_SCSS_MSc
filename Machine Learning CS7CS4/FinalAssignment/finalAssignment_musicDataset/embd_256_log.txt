@@ -1,0 +1,33 @@
+run embd_256: n_embd 256, n_layer 2, n_head 4, dropout 0.2, learning_rate 0.0003, block_size 256, batch_size 16, max_iters 5000
+1.651214 M parameters
+step 0: train loss 2.6761, val loss 2.6832
+step 200: train loss 1.8689, val loss 1.8342
+step 400: train loss 1.7914, val loss 1.7445
+step 600: train loss 1.7692, val loss 1.7285
+step 800: train loss 1.7488, val loss 1.7352
+step 1000: train loss 1.7285, val loss 1.6959
+step 1200: train loss 1.7095, val loss 1.6918
+step 1400: train loss 1.6864, val loss 1.6570
+step 1600: train loss 1.6299, val loss 1.6073
+step 1800: train loss 1.5846, val loss 1.5373
+step 2000: train loss 1.5210, val loss 1.4748
+step 2200: train loss 1.4654, val loss 1.4254
+step 2400: train loss 1.4398, val loss 1.3946
+step 2600: train loss 1.4115, val loss 1.3735
+step 2800: train loss 1.3822, val loss 1.3302
+step 3000: train loss 1.3460, val loss 1.2986
+step 3200: train loss 1.3347, val loss 1.2762
+step 3400: train loss 1.3135, val loss 1.2710
+step 3600: train loss 1.3166, val loss 1.2441
+step 3800: train loss 1.2941, val loss 1.2498
+step 4000: train loss 1.2757, val loss 1.2422
+step 4200: train loss 1.2737, val loss 1.2578
+step 4400: train loss 1.2532, val loss 1.2248
+step 4600: train loss 1.2726, val loss 1.2101
+step 4800: train loss 1.2296, val loss 1.2079
+step 4999: train loss 1.2251, val loss 1.1853
+val songs (14614 tokens): loss 1.0089, perplexity 2.74, accuracy 0.6705
+generated: interval distance 0.0082, in-key share 0.9821, copy rate 0.0110
+cDBGGAAGEDCBAGAACDGEGEDCBACGEGEDCBAGCEGEDCBAGCEEDCBABCBCBCBAGCEDCCEDCDEDEDCBREFGGGDDEFDEDCDEDCCEDCED
+gcgfEdaaaFEgGEdcCRfEdcfffBRBcaRBcCggBBcdcBBBcCAfFdFdFdFdFGFdCCRFGgGGFRCdFGFdFdFGFdFdFFGFdFFdFdFGFddF
+EEEEDcBcDEBcDAfABcDBDEfBcBBAEcDAAfAfAfAfEEDDRAAAAAAAAAAfAfAfAfEfAfAfAfAfABAGfEEDDABcBfAfAAfAfABcDBDE
